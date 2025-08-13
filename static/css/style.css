@@ -171,3 +171,20 @@ label {
     font: inherit;
     color: #fff;
 }
+
+/* Contenedor general */
+.container {
+  display: flex;
+  justify-content: center;   /* centra horizontalmente */
+  align-items: center;       /* centra verticalmente */
+  height: 100vh;             /* ocupa toda la pantalla */
+}
+
+/* Caja del resultado */
+.form-result {
+  background: #f4f4f4;
+  padding: 20px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: left; /* opcional: mantener texto alineado */
+}

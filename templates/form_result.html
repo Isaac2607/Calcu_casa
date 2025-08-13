@@ -16,14 +16,15 @@
   </header>
   <main>
     {% block content %}
-  <div class="form-result">
-  <p><strong>Nombre:</strong> {{ name }}</p>
-  <p><strong>Correo Electrónico:</strong> {{ email }}</p>
-  <p><strong>Dirección:</strong> {{ address }}</p>
-  <p><strong>Fecha de Visita:</strong> {{ date }}</p>
-  <p><strong>Información de casa:</strong> {{ house_info }}</p>
-</div>
-    {% endblock %}
+  <div class="container">
+    <div class="form-result">
+      <p><strong>Nombre:</strong> {{ name }}</p>
+      <p><strong>Correo Electrónico:</strong> {{ email }}</p>
+      <p><strong>Dirección:</strong> {{ address }}</p>
+      <p><strong>Fecha de Visita:</strong> {{ date }}</p>
+    </div>
+  </div>
+{% endblock %}
   </main>
   <footer>
   </footer>
